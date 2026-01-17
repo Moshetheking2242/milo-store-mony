@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>קופה חכמה | פתרון מתקדם לעסקים</title>
+
+  <!-- Google Analytics (חינמי) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}    
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #ffffff;
+    }
+    header {
+      padding: 70px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #020617, #1e293b);
+    }
+    header h1 {
+      font-size: 44px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 35px;
+      background: #22c55e;
+      color: #022c22;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+    .card {
+      background: #020617;
+      border-radius: 14px;
+      padding: 35px;
+      margin-top: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    ul { list-style: none; padding: 0; }
+    ul li { margin-bottom: 12px; font-size: 18px; }
+    .price { font-size: 38px; color: #22c55e; font-weight: bold; }
+
+    /* טופס */
+    form input, form textarea {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+    form button {
+      width: 100%;
+      padding: 15px;
+      background: #22c55e;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* כפתור וואטסאפ צף */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px 20px;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    footer {
+      background: #020617;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>קופה חכמה לעסקים</h1>
+  <p>מערכת קופה מתקדמת שמנהלת את העסק שלך – בפשטות ובמקצועיות</p>
+  <a class="btn" href="#form">השאר פרטים להצעה</a>
+</header>
+
+<section>
+  <h2>מה כוללת הקופה החכמה?</h2>
+  <div class="card">
+    <ul>
+      <li>✔ ניהול מכירות בזמן אמת</li>
+      <li>✔ ניהול מלאי אוטומטי</li>
+      <li>✔ דוחות חכמים</li>
+      <li>✔ תמיכה והדרכה אישית</li>
+      <li>✔ מערכת בעברית מלאה</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>מחיר</h2>
+  <div class="card">
+    <p class="price">₪4,500</p>
+    <p>תשלום חד־פעמי | ללא התחייבות</p>
+  </div>
+</section>
+
+<section>
+  <h2>מי אנחנו?</h2>
+  <div class="card">
+    <p>
+      אנחנו צוות מקצועי שמפתח פתרונות חכמים לעסקים בישראל,
+      עם מטרה אחת: לפשט ניהול ולהגדיל רווחים.
+    </p>
+  </div>
+</section>
+
+<section id="form">
+  <h2>השאר פרטים ונחזור אליך</h2>
+  <div class="card">
+    <form action="https://formspree.io/f/XXXXXXX" method="POST">
+      <input type="text" name="name" placeholder="שם מלא" required />
+      <input type="tel" name="phone" placeholder="טלפון" required />
+      <input type="email" name="email" placeholder="אימייל" />
+      <textarea name="message" placeholder="ספר לנו על העסק"></textarea>
+      <button type="submit">שלח פרטים</button>
+    </form>
+  </div>
+</section>
+
+<a class="whatsapp-float" href="https://wa.me/972500000000" target="_blank">וואטסאפ</a>
+
+<footer>
+  © 2026 קופה חכמה | כל הזכויות שמורות
+</footer>
+
+</body>
+</html>
